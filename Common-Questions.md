@@ -8,7 +8,7 @@ This is really two questions:
 
 Inside a running Docker container, the file path is `/config/id/.ui_info`.
 
-To find the equivalent host path, first run the following command identify which host path is mounted as `/config` inside the container:
+To find the equivalent host path, first run the following command to identify which host path is mounted as `/config` inside the container:
 
     docker inspect --format '{{ (index .Volumes "/config") }}' \
     `docker ps -qf ancestor=ajkerrigan/crashplan`
