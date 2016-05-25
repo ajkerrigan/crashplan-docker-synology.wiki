@@ -14,3 +14,7 @@ To find the equivalent host path, first run the following command to identify wh
     `docker ps -qf ancestor=ajkerrigan/crashplan`
 
 Relative to that path, look for `id/.ui_info`.
+
+> Where can I find the Dockerfile that was used to build the `ajkerrigan/crashplan` image?
+
+The [image](https://hub.docker.com/r/ajkerrigan/crashplan/) was built using [this Dockerfile](https://github.com/ajkerrigan/docker-containers/blob/master/crashplan/Dockerfile).
